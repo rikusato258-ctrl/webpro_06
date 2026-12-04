@@ -18,6 +18,4 @@ register --> entry:一覧表示
 new_register : post /keiyo2
 register --> new_register:新規登録処理
 new_register --> entry:一覧表示
-
-
 ```
