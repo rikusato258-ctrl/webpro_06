@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <img src="/public/image<%= data.filename %>" alt="<%= data.name %>" width="150">
+
+  <table>
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>キャラ名</td><td><%= data.name %></td></tr>
+    <tr><td>ロール</td><td><%= data.role %></td></tr>
+    <tr><td>キャラの強さ</td><td><%= data.tier %></td></tr>
+    <tr><td>難易度</td><td><%= data.usability %></td></tr>
+    <tr><td>キャラの特徴</td><td><%= data.detail_info %></td></tr>
+    <tr><td>相性の良いキャラ</td><td><%= data.combination %></td></tr>
+  </table>
+
+
+  <a href="/ow/edit/<%= id %>">編集</a>
+  <a href="/ow">キャラ一覧に戻る</a>
+</body>
+</html>
