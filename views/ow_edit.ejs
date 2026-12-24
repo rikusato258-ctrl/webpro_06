@@ -1,0 +1,39 @@
+<!Doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/ow/update/<%= data.id %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>ID</td><td><%= data.id %></td></tr>
+      <tr><td>キャラ名</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>ロール</td><td>
+        <label><input type="radio" name="role" value="タンク" required>タンク</label>
+        <label><input type="radio" name="role" value="DPS">DPS</label>
+        <label><input type="radio" name="role" value="サポート">サポート</label><br>
+
+      <tr><td>キャラの強さ</td><td>
+        <label><input type="radio" name="tier" value="S" required>S</label>
+        <label><input type="radio" name="tier" value="A">A</label>
+        <label><input type="radio" name="tier" value="B">B</label>
+        <label><input type="radio" name="tier" value="C">C</label>
+        <label><input type="radio" name="tier" value="D">D</label><br>
+      <tr><td>難易度</td><td>
+        <label><input type="radio" name="usability" value="S" required>S</label>
+        <label><input type="radio" name="usability" value="A">A</label>
+        <label><input type="radio" name="usability" value="B">B</label>
+        <label><input type="radio" name="usability" value="C">C</label>
+        <label><input type="radio" name="usability" value="D">D</label><br>
+      <tr><td>キャラの特徴</td><td><input type="text" name="detail_info" value="<%= data.detail_info %>"></td></tr>
+      <tr><td>相性の良いキャラ</td><td><input type="text" name="combination" value="<%= data.combination %>"></td></tr>
+      
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/ow/">駅一覧に戻る</a>
+</body>
+</html>

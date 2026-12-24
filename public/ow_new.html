@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>キャラ追加</title>
+</head>
+<body>
+  <h2>キャラ追加</h2>
+  <form action="/ow" method="POST">
+
+    <label for="name">名前:</label>
+    <input type="text" id="name" name="name" required><br>
+
+    ロール:
+    <label><input type="radio" name="role" value="タンク" required>タンク</label>
+    <label><input type="radio" name="role" value="DPS">DPS</label>
+    <label><input type="radio" name="role" value="サポート">サポート</label><br>
+
+
+    キャラの強さ：
+    <label><input type="radio" name="tier" value="S" required>S</label>
+    <label><input type="radio" name="tier" value="A">A</label>
+    <label><input type="radio" name="tier" value="B">B</label>
+    <label><input type="radio" name="tier" value="C">C</label>
+    <label><input type="radio" name="tier" value="D">D</label><br>
+
+    難易度：
+    <label><input type="radio" name="usability" value="S" required>S</label>
+    <label><input type="radio" name="usability" value="A">A</label>
+    <label><input type="radio" name="usability" value="B">B</label>
+    <label><input type="radio" name="usability" value="C">C</label>
+    <label><input type="radio" name="usability" value="D">D</label><br>
+
+
+    <label for="detail_info">キャラの特徴:</label>
+    <input type="text" id="detail_info" name="detail_info" required><br>
+
+    <label for="combination">相性の良いキャラ:</label>
+    <input type="text" id="combination" name="combination"><br>
+
+    <label for="anti">苦手なキャラ:</label>
+    <input type="text" id="anti" name="anti"><br>
+
+    <input type="submit" value="登録">
+  </form>
+  <a href="/ow">キャラ一覧に戻る</a>
+</body>
+</html>
