@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <link rel="stylesheet" href="/public/ow.css">
   <meta charset="utf-8">
   <title><%= data.name %></title>
 </head>
@@ -17,6 +18,7 @@
     <tr><td>難易度</td><td><%= data.usability %></td></tr>
     <tr><td>キャラの特徴</td><td><%= data.detail_info %></td></tr>
     <tr><td>相性の良いキャラ</td><td><%= data.combination %></td></tr>
+    <tr><td>苦手なキャラ</td><td><%= data.anti %></td></tr> 
   </table>
   <a href="/ow/edit/<%= data.id %>">編集</a>
   <a href="/ow">キャラ一覧に戻る</a>

@@ -3,44 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <title>キャラ追加</title>
+  <link rel="stylesheet" href="/public/ow.css">
 </head>
 <body>
   <h2>キャラ追加</h2>
   <form action="/ow" method="POST">
-
-    <label for="name">名前:</label>
-    <input type="text" id="name" name="name" required><br>
-
-    ロール:
-    <label><input type="radio" name="role" value="タンク" required>タンク</label>
-    <label><input type="radio" name="role" value="DPS">DPS</label>
-    <label><input type="radio" name="role" value="サポート">サポート</label><br>
-
-
-    キャラの強さ：
-    <label><input type="radio" name="tier" value="S" required>S</label>
-    <label><input type="radio" name="tier" value="A">A</label>
-    <label><input type="radio" name="tier" value="B">B</label>
-    <label><input type="radio" name="tier" value="C">C</label>
-    <label><input type="radio" name="tier" value="D">D</label><br>
-
-    難易度：
-    <label><input type="radio" name="usability" value="S" required>S</label>
-    <label><input type="radio" name="usability" value="A">A</label>
-    <label><input type="radio" name="usability" value="B">B</label>
-    <label><input type="radio" name="usability" value="C">C</label>
-    <label><input type="radio" name="usability" value="D">D</label><br>
-
-
-    <label for="detail_info">キャラの特徴:</label>
-    <input type="text" id="detail_info" name="detail_info" required><br>
-
-    <label for="combination">相性の良いキャラ:</label>
-    <input type="text" id="combination" name="combination"><br>
-
-    <label for="anti">苦手なキャラ:</label>
-    <input type="text" id="anti" name="anti"><br>
-
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>キャラ名</td><td><input type="text" name="name" required></td></tr>
+      <tr><td>ロール</td><td>
+        <label><input type="radio" name="role" value="タンク" required>タンク</label>
+        <label><input type="radio" name="role" value="DPS">DPS</label>
+        <label><input type="radio" name="role" value="サポート">サポート</label>
+      </td></tr>
+      <tr><td>キャラの強さ</td><td>
+        <label><input type="radio" name="tier" value="S" required>S</label>
+        <label><input type="radio" name="tier" value="A">A</label>
+        <label><input type="radio" name="tier" value="B">B</label>
+        <label><input type="radio" name="tier" value="C">C</label>
+        <label><input type="radio" name="tier" value="D">D</label>
+      </td></tr>
+      <tr><td>難易度</td><td>
+        <label><input type="radio" name="usability" value="S" required>S</label>
+        <label><input type="radio" name="usability" value="A">A</label>
+        <label><input type="radio" name="usability" value="B">B</label>
+        <label><input type="radio" name="usability" value="C">C</label>
+        <label><input type="radio" name="usability" value="D">D</label>
+      </td></tr>
+      <tr><td>キャラの特徴</td><td><input type="text" name="detail_info" required></td></tr>
+      <tr><td>相性の良いキャラ</td><td><input type="text" name="combination"></td></tr>
+      <tr><td>苦手なキャラ</td><td><input type="text" name="anti"></td></tr>
+    </table>
     <input type="submit" value="登録">
   </form>
   <a href="/ow">キャラ一覧に戻る</a>

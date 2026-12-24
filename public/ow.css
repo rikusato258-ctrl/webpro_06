@@ -1,0 +1,28 @@
+body {
+  position: relative;
+  background: #E3EFF9;
+  color: #243B53;
+}
+
+table {
+  border-collapse: collapse;
+  border: solid 2px #527FA6;
+  background: #D6EAF8;
+}
+
+th, td {
+  padding: 4px 20px;
+  border-right: 1.5px solid #5a7fa6;
+  font-size: 18px;
+}
+
+th{
+  border: solid 2px #527FA6;
+}
+
+img.rogo {
+  position: absolute;
+  top: 26px;
+  right: 15px;
+  width: 450px;
+}

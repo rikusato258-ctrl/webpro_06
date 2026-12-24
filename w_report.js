@@ -68,6 +68,7 @@ app.post("/ow/update/:number", (req, res) => {
   ow_info[number].usability = req.body.usability;
   ow_info[number].detail_info = req.body.detail_info;
   ow_info[number].combination = req.body.combination;
+  ow_info[number].anti = req.body.anti;
   res.redirect('/ow' );
 });
 

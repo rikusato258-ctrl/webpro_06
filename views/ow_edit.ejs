@@ -1,6 +1,7 @@
 <!Doctype html>
 <html>
 <head>
+  <link rel="stylesheet" href="/public/ow.css">
   <meta charset="utf-8">
   <title><%= data.name %></title>
 </head>
@@ -30,7 +31,7 @@
         <label><input type="radio" name="usability" value="D">D</label><br>
       <tr><td>キャラの特徴</td><td><input type="text" name="detail_info" value="<%= data.detail_info %>"></td></tr>
       <tr><td>相性の良いキャラ</td><td><input type="text" name="combination" value="<%= data.combination %>"></td></tr>
-      
+      <tr><td>苦手なキャラ</td><td><input type="text" name="anti" value="<%= data.anti %>"></td></tr>
     </table>
     <input type="submit" value="登録">
   </form>

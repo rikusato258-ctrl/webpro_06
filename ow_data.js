@@ -30,6 +30,7 @@ module.exports = [
     detail_info: "巨大なバリアで味方を守りながら最前線を押し上げる近接特化型のタンクヒーロー",
     combination: "キャスディ，ルシオ",
     filename: "/reinhardt.png",
+    anti: "キャスディ，トレーサー",
   },
   {
     id: 4,
@@ -40,6 +41,7 @@ module.exports = [
     detail_info: "機動力を活かして敵の後ろに入り込み，後衛を優先的に倒していくキャラ",
     combination: "ウィンストン，キリコ",
     filename: "/tracer.png",
+    anti: "キャスディ，キリコ",
   },
   
   {
@@ -51,6 +53,7 @@ module.exports = [
     detail_info: "中距離からハンドガンでダメージを出していくキャラ．",
     combination: "シグマ，アナ",
     filename: "/cassidy.png",
+    anti: "ウィンストン，D.Va",
   },
   {
     id: 6,
@@ -61,6 +64,7 @@ module.exports = [
     detail_info: "機動力を活かしながら味方と共に前に出て回復・支援するキャラ",
     combination: "トレーサー，シグマ",
     filename: "/kiriko.png",
+    anti: "シグマ，キャスディ",
   },
   {
     id: 7,
@@ -71,5 +75,6 @@ module.exports = [
     detail_info: "スナイパーライフルを介して，遠距離から味方を回復・支援するキャラ",
     combination: "ウィンストン，キャスディ",
     filename: "/ana.png",
+    anti: "トレーサー，ウィンストン",
   },
 ];
