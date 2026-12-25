@@ -20,7 +20,8 @@
     <tr><td>相性の良いキャラ</td><td><%= data.combination %></td></tr>
     <tr><td>苦手なキャラ</td><td><%= data.anti %></td></tr> 
   </table>
-  <a href="/ow/edit/<%= data.id %>">編集</a>
-  <a href="/ow">キャラ一覧に戻る</a>
+  <a href="/ow/edit/<%= data.id %>">＜編集＞</a><br>
+  <a href="/ow">＜キャラ一覧に戻る＞</a><br>
+  <a href="/ow/delete/<%= data.id %>">＜削除＞</a>
 </body>
 </html>

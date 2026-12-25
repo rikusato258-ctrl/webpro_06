@@ -1,0 +1,26 @@
+<!Doctype html>
+<html>
+<head>
+  <link rel="stylesheet" href="/public/spot.css">
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の編集</h2>
+  <form action="/spot/update/<%= data.id %>" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>ID</td><td><%= data.id %></td></tr>
+      <tr><td>場所の名前</td><td><input type="text" name="name" value="<%= data.name %>"></td></tr>
+      <tr><td>住所</td><td><input type="text" name="detail_locate" value="<%= data.detail_locate %>"></td></tr>
+      <tr><td>ジャンル</td><td><input type="text" name="genre" value="<%= data.genre %>"></td></tr>
+      <tr><td>最寄り駅</td><td><input type="text" name="station" value="<%= data.station %>">駅</td></tr>
+      <tr><td>創業年（西暦）</td><td><input type="text" name="year" value="<%= data.year %>">年</td></tr>
+      <tr><td>場所の特徴</td><td><input type="text" name="detail_info2" value="<%= data.detail_info2 %>"></td></tr>
+      <tr><td>入場料（円）</td><td><input type="text" name="cost" min="0" value="<%= data.cost %>">円</td></tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/spot">＜場所一覧に戻る＞</a>
+</body>
+</html>

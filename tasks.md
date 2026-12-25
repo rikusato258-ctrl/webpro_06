@@ -9,7 +9,7 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
 ※絵文字はGithub拡張なので，Github上で確認すること
 
 - [ ] 開発者向けドキュメントの作業
-  - [x] 対象とするシステムの決定:white_check_mark:
+  - [ ] 対象とするシステムの決定:white_check_mark:
   - [ ] データ構造の決定 :white_check_mark:
   - [ ] ページ構造の検討 :white_check_mark:
   - [ ] ページ遷移の検討 :white_check_mark:

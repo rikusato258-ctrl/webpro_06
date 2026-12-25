@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="/public/spot.css">
+  <meta charset="utf-8">
+  <title><%= data.name %></title>
+</head>
+<body>
+  <h2><%= data.name %>の詳細</h2>
+  <img src="/public/image<%= data.filename %>" alt="<%= data.name %>" width="150">
+
+  <table class="detail">
+    <tr><th>項目</th><th>データ</th></tr>
+    <tr><td>ID</td><td><%= data.id %></td></tr>
+    <tr><td>場所の名前</td><td><%= data.name %></td></tr>
+    <tr><td>住所</td><td><%= data.detail_locate %></td></tr>
+    <tr><td>ジャンル</td><td><%= data.genre %></td></tr>
+    <tr><td>最寄り駅</td><td><%= data.station %>駅</td></tr>
+    <tr><td>創業年数</td><td><%= data.year %>年</td></tr>
+    <tr><td>場所の特徴</td><td><%= data.detail_info2 %></td></tr>
+    <tr><td>入場料</td><td><%= data.cost %>円</td></tr>
+  </table>
+  <a href="/spot/edit/<%= data.id %>">＜編集＞</a><br>
+  <a href="/spot">＜場所一覧に戻る＞</a><br>
+  <a href="/spot/delete/<%= data.id %>">＜削除＞</a>
+</body>
+</html>

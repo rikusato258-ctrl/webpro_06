@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>場所追加</title>
+  <link rel="stylesheet" href="/public/spot.css">
+</head>
+<body>
+  <h2>場所追加</h2>
+  <form action="/spot" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr><td>場所の名前</td><td><input type="text" name="name" required></td></tr>
+      <tr><td>住所</td><td><input type="text" name="detail_locate" required></td></tr>
+      <tr><td>ジャンル</td><td><input type="text" name="genre" required></td></tr>
+      <tr><td>最寄り駅</td><td><input type="text" name="station">駅</td></tr>
+      <tr><td>創業年数</td><td><input type="text" name="year">年</td></tr>
+      <tr><td>場所の特徴</td><td><input type="text" name="detail_info2" required></td></tr>
+      <tr><td>入場料など</td><td><input type="text" name="cost">円</td></tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/spot">＜場所一覧に戻る＞</a>
+</body>
+</html>
