@@ -188,9 +188,24 @@ app.post("/camp", (req, res) => {
   const environment = req.body.environment;
   const checkin = req.body.checkin;
   const checkout = req.body.checkout;
-  const facility = req.body.facility;
+  const site_ground = req.body.site_ground;
+  let facility = "";
+  if (req.body.shower) { facility = facility + "シャワー，"; }
+  if (req.body.bathroom) { facility = facility + "お風呂，"; }
+  if (req.body.toilet) { facility = facility + "トイレ，"; }
+  if (req.body.kitchen) { facility = facility + "炊事棟，"; }
+  if (req.body.hotwater) { facility = facility + "給湯，"; }
+  if (req.body.shop) { facility = facility + "売店，"; }
+  if (req.body.trash) { facility = facility + "ゴミ捨て場，"; }
+  if (req.body.charcoal) { facility = facility + "炭捨て場，"; }
+  if (req.body.electric) { facility = facility + "AC電源，"; }
+  if (req.body.wifi) { facility = facility + "WiFi，"; }
+  if (req.body.auto) { facility = facility + "自動販売機，"; }
+  if (req.body.cabin) { facility = facility + "キャビン，"; }
+  if (req.body.cottage) { facility = facility + "コテージ，"; }
+  if (req.body.other_info) { facility = facility + req.body.other_info + "，"; }
   const detail_info3 = req.body.detail_info3;
-  camp_info.push( { id: id, name: name, detail_locate2: detail_locate2, environment: environment, checkin: checkin, checkout: checkout, facility: facility, detail_info3: detail_info3, filename: "/noimage.png" } );
+  camp_info.push( { id: id, name: name, detail_locate2: detail_locate2, environment: environment, checkin: checkin, checkout: checkout, site_ground: site_ground, facility: facility, detail_info3: detail_info3, filename: "/noimage.png" } );
   console.log( camp_info );
   res.render('camp', {data: camp_info} );
 });
@@ -204,17 +219,32 @@ app.get("/camp/edit/:number", (req, res) => {
 
 // Update
 app.post("/camp/update/:number", (req, res) => {
-  const number = req.params.number -1;
+  const number = req.params.number - 1;
   camp_info[number].name = req.body.name;
   camp_info[number].detail_locate2 = req.body.detail_locate2;
   camp_info[number].environment = req.body.environment;
   camp_info[number].checkin = req.body.checkin;
   camp_info[number].checkout = req.body.checkout;
-  camp_info[number].facility = req.body.facility;
+  camp_info[number].site_ground = req.body.site_ground;
+  let facility = "";
+  if (req.body.shower) { facility = facility + "シャワー，"; }
+  if (req.body.bathroom) { facility = facility + "お風呂，"; } 
+  if (req.body.toilet) { facility = facility + "トイレ，"; }
+  if (req.body.kitchen) { facility = facility + "炊事棟，"; }
+  if (req.body.hotwater) { facility = facility + "給湯，"; }  
+  if (req.body.shop) { facility = facility + "売店，"; }
+  if (req.body.trash) { facility = facility + "ゴミ捨て場，"; }
+  if (req.body.charcoal) { facility = facility + "炭捨て場，"; }
+  if (req.body.electric) { facility = facility + "AC電源，"; }
+  if (req.body.wifi) { facility = facility + "WiFi，"; }
+  if (req.body.auto) { facility = facility + "自動販売機，"; } 
+  if (req.body.cabin) { facility = facility + "キャビン，"; }
+  if (req.body.cottage) { facility = facility + "コテージ，"; } 
+  if( req.body.other_info ) { facility = facility + req.body.other_info + "，"; }
+  camp_info[number].facility = facility;
   camp_info[number].detail_info3 = req.body.detail_info3;
-  res.redirect('/camp' );
+  res.redirect('/camp');
 });
-
 //camp_INFORMATION
 
 app.listen(8080, () => console.log("Example app listening on port 8080!"));

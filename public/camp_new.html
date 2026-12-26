@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>キャンプ場追加</title>
+  <link rel="stylesheet" href="/public/camp.css">
+</head>
+<body>
+  <h2>キャンプ場追加</h2>
+  <form action="/camp" method="POST">
+    <table>
+      <tr><th>項目</th><th>データ</th></tr>
+      <tr class="feature-row2">
+        <td>キャンプ場の名前</td><td><input type="text" name="name" required></td>
+      </tr>
+      <tr class="feature-row2">
+        <td>住所</td><td><input type="text" name="detail_locate2" required></td>
+      </tr>
+      <tr><td>周辺の自然環境</td><td>
+        <input type="radio" name="environment" id="env1" value="湖畔" required>
+        <label for="env1">湖畔</label>
+
+        <input type="radio" name="environment" id="env2" value="公園">
+        <label for="env2">公園</label>
+
+        <input type="radio" name="environment" id="env3" value="山">
+        <label for="env3">山</label>
+
+        <input type="radio" name="environment" id="env4" value="林間">
+        <label for="env4">林間</label>
+
+        <input type="radio" name="environment" id="env5" value="川">
+        <label for="env5">川</label><br>
+      </td></tr>
+
+      <tr><td>チェックイン</td><td><input type="text" name="checkin"></td></tr>
+      <tr><td>チェックアウト</td><td><input type="text" name="checkout">（翌日）</td></tr>
+       
+      <tr><td>サイトの地面</td><td>
+        <input type="radio" name="site_ground" id="ground1" value="土" required>
+        <label for="ground1">土</label>
+
+        <input type="radio" name="site_ground" id="ground2" value="砂利">
+        <label for="ground2">砂利</label>
+
+        <input type="radio" name="site_ground" id="ground3" value="芝">
+        <label for="ground3">芝</label>
+
+        <input type="radio" name="site_ground" id="ground4" value="土と芝">
+        <label for="ground4">土と芝</label><br>
+      </td></tr>
+      <tr><td>場内共有設備</td><td>
+        <input type="checkbox" name="shower" id="shower">
+        <label for="shower">シャワー</label>
+
+        <input type="checkbox" name="bathroom" id="bathroom">
+        <label for="bathroom">お風呂</label>
+
+        <input type="checkbox" name="toilet" id="toilet">
+        <label for="toilet">トイレ</label>
+
+        <input type="checkbox" name="kitchen" id="kitchen">
+        <label for="kitchen">炊事棟</label>
+
+        <input type="checkbox" name="hotwater" id="hotwater">
+        <label for="hotwater">給湯</label>
+
+        <input type="checkbox" name="shop" id="shop">
+        <label for="shop">売店</label>
+
+        <input type="checkbox" name="trash" id="trash">
+        <label for="trash">ゴミ捨て場</label>
+
+        <input type="checkbox" name="charcoal" id="charcoal">
+        <label for="charcoal">炭捨て場</label><br>
+
+        <input type="checkbox" name="electric" id="electric">
+        <label for="electric">AC電源</label>
+
+        <input type="checkbox" name="wifi" id="wifi">
+        <label for="wifi">WiFi</label>
+
+        <input type="checkbox" name="auto" id="auto">
+        <label for="auto">自動販売機</label>
+
+        <input type="checkbox" name="cabin" id="cabin">
+        <label for="cabin">キャビン</label>
+
+        <input type="checkbox" name="cottage" id="cottage">
+        <label for="cottage">コテージ</label>
+
+        <input type="text" name="other_info" id="other_info">
+        <label for="other_info">その他</label><br>
+      </td></tr>
+      <tr class="feature-row">
+        <td>キャンプ場の特徴</td><td><input type="text" name="detail_info3"></td>
+      </tr>
+    </table>
+    <input type="submit" value="登録">
+  </form>
+  <a href="/camp">＜キャンプ場一覧に戻る＞</a>
+</body>
+</html>

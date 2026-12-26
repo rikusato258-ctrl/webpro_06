@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="stylesheet" href="/public/camp.css">
+  <meta charset="utf-8">
+  <title>山梨県キャンプ場一覧</title>
+</head>
+<body>
+  <h2>山梨県キャンプ場一覧</h2>
+  <img src="/public/image/camp_image.png" width="275" class="rogo">
+  <table>
+    <tr>
+        <th>ID</th>
+        <th>名前</th>
+        <th>住所</th>
+        <th>周辺の自然環境</th>
+    </tr>
+    <% for( let row of data ) { %>
+    <tr>
+      <td><%= row.id %></td>
+      <td><a href="/camp/<%= row.id %>"><%= row.name %></a></td>
+      <td><%= row.detail_locate2 %></td>
+      <td><%= row.environment %></td>
+    </tr>
+    <% } %>
+  </table>
+  <a href="/camp/create">＜追加＞</a>
+</body>
+</html>
