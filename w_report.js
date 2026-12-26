@@ -144,4 +144,77 @@ app.post("/spot/update/:number", (req, res) => {
   res.redirect('/spot' );
 });
 
+//spot_INFORMATION
+
+//==========================================================================
+
+//camp_INFORMATION
+
+const camp_info = require("./camp_data");
+
+//一覧
+app.get("/camp", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  res.render('camp', {data: camp_info} );
+});
+
+//Create
+app.get("/camp/create", (req, res) => {
+  res.redirect('/public/camp_new.html');
+});
+
+//Read
+app.get("/camp/:number", (req, res) => {
+  // 本来ならここにDBとのやり取りが入る
+  const number = req.params.number -1 ;
+  const detail = camp_info[ number ];
+  res.render('camp_detail', {id: number, data: detail} );
+});
+
+//Delete
+app.get("/camp/delete/:number", (req, res) => {
+  camp_info.splice( req.params.number-1, 1 );
+  for( let i = 0; i < camp_info.length; i++ ) {
+    camp_info[i].id = i + 1;
+  }
+  res.redirect('/camp' );
+});
+
+//Create
+app.post("/camp", (req, res) => {
+  const id = camp_info.length + 1;
+  const name = req.body.name;
+  const detail_locate2 = req.body.detail_locate2;
+  const environment = req.body.environment;
+  const checkin = req.body.checkin;
+  const checkout = req.body.checkout;
+  const facility = req.body.facility;
+  const detail_info3 = req.body.detail_info3;
+  camp_info.push( { id: id, name: name, detail_locate2: detail_locate2, environment: environment, checkin: checkin, checkout: checkout, facility: facility, detail_info3: detail_info3, filename: "/noimage.png" } );
+  console.log( camp_info );
+  res.render('camp', {data: camp_info} );
+});
+
+// Edit
+app.get("/camp/edit/:number", (req, res) => {
+  const number = req.params.number -1;
+  const detail = camp_info[ number ];
+  res.render('camp_edit', {id: number, data: detail} );
+});
+
+// Update
+app.post("/camp/update/:number", (req, res) => {
+  const number = req.params.number -1;
+  camp_info[number].name = req.body.name;
+  camp_info[number].detail_locate2 = req.body.detail_locate2;
+  camp_info[number].environment = req.body.environment;
+  camp_info[number].checkin = req.body.checkin;
+  camp_info[number].checkout = req.body.checkout;
+  camp_info[number].facility = req.body.facility;
+  camp_info[number].detail_info3 = req.body.detail_info3;
+  res.redirect('/camp' );
+});
+
+//camp_INFORMATION
+
 app.listen(8080, () => console.log("Example app listening on port 8080!"));
