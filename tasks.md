@@ -16,17 +16,17 @@ GithubのProjectよりも細かい単位で管理できるメリットがある�
   - [ ] HTTPメソッドとリソース名の決定
   - [ ] ページ遷移図の作成 :white_check_mark:
   - [ ] ページ構造の決定 :white_check_mark:
-  - [ ] ドキュメントの構成の検討 :thinking:
-  - [ ] 概要 :writing_hand:
-  - [ ] HTTPメソッドとリソース名一覧 :writing_hand:
-  - [ ] リソース名ごとの機能の詳細 :writing_hand:
+  - [ ] ドキュメントの構成の検討 :white_check_mark:
+  - [ ] 概要 :white_check_mark:
+  - [ ] HTTPメソッドとリソース名一覧 :white_check_mark:
+  - [ ] リソース名ごとの機能の詳細 :white_check_mark:
 - [ ] 管理者向けドキュメントの構成
   - [ ] インストールから起動までの手順確認 :computer:
-  - [ ] インストール方法 :writing_hand:
-  - [ ] 起動方法 :writing_hand:
-  - [ ] 起動できない場合 :writing_hand:
-  - [ ] 終了方法 :writing_hand:
-  - [ ] 分かっている不具合 :writing_hand:
+  - [ ] インストール方法 :white_check_mark:
+  - [ ] 起動方法 :white_check_mark:
+  - [ ] 起動できない場合 :white_check_mark:
+  - [ ] 終了方法 :white_check_mark:
+  - [ ] 分かっている不具合 :white_check_mark:
 - [ ] 利用者向けドキュメントの作業
   - [ ] 構成の検討 :thinking:
   - [ ] スクリーンショットの保存と整理 :computer:
